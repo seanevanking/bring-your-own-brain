@@ -24,11 +24,11 @@ brain."* Go through the three phases in order; don't skip the interview.
 
 This is the lightweight, markdown on-ramp. If you'd rather stand up a Postgres + MCP brain
 you own — copy-paste, no coding, ~45 minutes — adopt **Nate Jones's Open Brain (OB1)**:
-<https://natesnewsletter.substack.com>
+(https://github.com/NateBJones-Projects/OB1)
 
 ## Credit
 
-The wiki pattern is [Andrej Karpathy's](https://github.com/karpathy); this skill packages
+The wiki pattern is [Andrej Karpathy's](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f); this skill packages
 the scaffold → interview → seed-from-your-chats workflow around it.
 
 ---
